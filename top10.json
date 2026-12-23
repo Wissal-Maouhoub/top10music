@@ -1,0 +1,12 @@
+[
+  { "titre": "Bohemian Rhapsody", "artiste": "Queen", "date": "1975-10-31" },
+  { "titre": "Billie Jean", "artiste": "Michael Jackson", "date": "1983-01-02" },
+  { "titre": "Smells Like Teen Spirit", "artiste": "Nirvana", "date": "1991-09-10" },
+  { "titre": "Hey Jude", "artiste": "The Beatles", "date": "1968-08-26" },
+  { "titre": "Imagine", "artiste": "John Lennon", "date": "1971-10-11" },
+  { "titre": "Rolling in the Deep", "artiste": "Adele", "date": "2010-11-29" },
+  { "titre": "Someone Like You", "artiste": "Adele", "date": "2011-01-24" },
+  { "titre": "Uptown Funk", "artiste": "Mark Ronson ft. Bruno Mars", "date": "2014-11-10" },
+  { "titre": "Shape of You", "artiste": "Ed Sheeran", "date": "2017-01-06" },
+  { "titre": "Blinding Lights", "artiste": "The Weeknd", "date": "2019-11-29" }
+]
